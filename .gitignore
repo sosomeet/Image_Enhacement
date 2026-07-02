@@ -1,4 +1,7 @@
-.venv/
+﻿# ignore large generated & dataset files
+data/HR/
+data/processed/
 models/
-data/
-weights/
+outputs/
+*.pth
+*.pt
