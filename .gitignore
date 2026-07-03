@@ -2,3 +2,9 @@
 dataset/
 archive.zip
 checkpoints/
+*.png
+!epoch_005_pred.png
+!epoch_300_pred.png
+!103_comparison.png
+!104_comparison.png
+!105_comparison.png

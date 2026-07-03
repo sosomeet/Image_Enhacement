@@ -2,8 +2,8 @@
 U-Net image enhancement evaluation script aligned with revised training save structure.
 
 Dataset structure:
-    ./dataset/test/low_res
-    ./dataset/test/high_res
+    ./dataset/val/low_res
+    ./dataset/val/high_res
 
 Default model path:
     ./models_enhancement/best/model_best.pth
@@ -496,8 +496,8 @@ def evaluate(args) -> None:
 def parse_args():
     parser = argparse.ArgumentParser(description="Evaluate U-Net Image Enhancement model")
 
-    parser.add_argument("--low_dir", type=str, default="./dataset/test/low_res")
-    parser.add_argument("--high_dir", type=str, default="./dataset/test/high_res")
+    parser.add_argument("--low_dir", type=str, default="./dataset/val/low_res")
+    parser.add_argument("--high_dir", type=str, default="./dataset/val/high_res")
     parser.add_argument("--models_dir", type=str, default="./models_enhancement")
     parser.add_argument(
         "--weights_choice",
