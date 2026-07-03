@@ -1,0 +1,14 @@
+Evaluation Results
+------------------
+Model path   : D:\University\4-1.5\BOA_lab\Week1_260629_0705\Image_Enhacement\models_enhancement\best\model_best.pth
+Loaded type  : state_dict
+Epoch        : None
+Best val loss: None
+Test samples : 170
+L1 Loss      : 0.023167
+MSE Loss     : 0.001364
+PSNR         : 29.4523 dB
+SSIM         : 0.985899
+CSV          : D:\University\4-1.5\BOA_lab\Week1_260629_0705\Image_Enhacement\outputs\eval_SSIM_enhancement\evaluation_metrics.csv
+Visuals      : D:\University\4-1.5\BOA_lab\Week1_260629_0705\Image_Enhacement\outputs\eval_SSIM_enhancement\visuals
+Predictions  : D:\University\4-1.5\BOA_lab\Week1_260629_0705\Image_Enhacement\outputs\eval_SSIM_enhancement\predictions
